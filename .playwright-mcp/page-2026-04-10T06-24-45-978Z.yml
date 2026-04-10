@@ -1,0 +1,55 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "VisualJS" [level=1] [ref=e5]
+    - generic [ref=e6]: JavaScript Runtime Visualizer
+  - generic [ref=e7]:
+    - button "Load" [ref=e8]
+    - button "Step" [active] [ref=e9]
+    - button "Play" [ref=e10]
+    - button "Reset" [ref=e11]
+    - generic [ref=e12]:
+      - generic [ref=e13]: "Speed:"
+      - slider [ref=e14]: "500"
+      - generic [ref=e15]: 500ms
+    - generic [ref=e17]: "Step: 3"
+  - generic [ref=e18]:
+    - generic [ref=e22]:
+      - generic [ref=e24]:
+        - generic [ref=e25]: "1"
+        - generic [ref=e26]: "2"
+        - generic [ref=e27]: "3"
+        - generic [ref=e28]: "4"
+        - generic [ref=e29]: "5"
+        - generic [ref=e30]: "6"
+        - generic [ref=e31]: "7"
+      - textbox [ref=e32]:
+        - generic [ref=e33]: "function fibonacci(n) {"
+        - generic [ref=e34]: if (n <= 1) return n;
+        - generic [ref=e35]: return fibonacci(n - 1) + fibonacci(n - 2);
+        - generic [ref=e36]: "}"
+        - generic [ref=e38]: const result = fibonacci(4);
+        - generic [ref=e39]: console.log(result);
+    - generic [ref=e40]:
+      - generic [ref=e41]:
+        - heading "Call Stack" [level=3] [ref=e42]
+        - generic [ref=e47]:
+          - generic [ref=e48]:
+            - generic [ref=e49]: global()
+            - generic [ref=e50]: running
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - generic [ref=e53]: this
+              - generic [ref=e54]: ":"
+              - generic [ref=e55]: undefined
+            - generic [ref=e56]:
+              - generic [ref=e57]: Scope Chain
+              - generic [ref=e58]:
+                - generic [ref=e59]: Global
+                - generic [ref=e65]: "fibonacci: f fibonacci()"
+              - generic [ref=e61]:
+                - generic [ref=e62]: Global
+                - generic [ref=e63]: empty
+      - generic [ref=e44]:
+        - heading "Console" [level=3] [ref=e45]
+        - generic [ref=e46]: No output
+      - generic [ref=e64]: Executing line 6

@@ -1,0 +1,75 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "VisualJS" [level=1] [ref=e5]
+    - generic [ref=e6]: JavaScript Runtime Visualizer
+  - generic [ref=e7]:
+    - combobox [ref=e8] [cursor=pointer]:
+      - option "Examples..." [disabled] [selected]
+      - option "Counter Closure"
+      - option "Loop Closure Trap"
+      - option "Classic Event Loop"
+      - option "Promise Chain"
+      - option "Microtask vs Macrotask"
+      - option "Method vs Function this"
+      - option "call / apply / bind"
+      - option "new Operator"
+      - option "Arrow vs Regular this"
+      - option "Try / Catch / Finally"
+      - option "Basic Async/Await"
+      - option "Sequential Awaits"
+      - option "Async + Event Loop"
+      - option "Fibonacci"
+      - option "Factorial"
+    - button "Load" [ref=e10]
+    - button "Step" [ref=e11]
+    - button "Back" [disabled] [ref=e12]
+    - button "Play" [ref=e13]
+    - button "Reset" [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]: "Speed:"
+      - slider [ref=e17]: "500"
+      - generic [ref=e18]: 500ms
+    - generic [ref=e19]:
+      - generic [ref=e20]: "Step: 0"
+      - button "Share" [ref=e22]
+      - button "Light" [ref=e23]
+  - generic [ref=e24]:
+    - generic [ref=e28]:
+      - generic [ref=e31]:
+        - generic [ref=e32]: "1"
+        - generic [ref=e33]: "2"
+        - generic [ref=e34]: "3"
+        - generic [ref=e35]: "4"
+        - generic [ref=e36]: "5"
+        - generic [ref=e37]: "6"
+        - generic [ref=e38]: "7"
+        - generic [ref=e39]: "8"
+        - generic [ref=e40]: "9"
+        - generic [ref=e41]: "10"
+        - generic [ref=e42]: "11"
+      - textbox [ref=e43]:
+        - generic [ref=e44]: console.log("Start");
+        - generic [ref=e46]: "setTimeout(function timer() {"
+        - generic [ref=e47]: console.log("Timeout");
+        - generic [ref=e48]: "}, 0);"
+        - generic [ref=e50]: "Promise.resolve(\"Resolved\").then(function onFulfilled(val) {"
+        - generic [ref=e51]: console.log(val);
+        - generic [ref=e52]: "});"
+        - generic [ref=e54]: console.log("End");
+    - generic [ref=e58]:
+      - generic [ref=e59]:
+        - heading "Call Stack" [level=3] [ref=e60]
+        - generic [ref=e61]: Empty
+      - generic [ref=e62]:
+        - heading "Event Loop" [level=3] [ref=e63]
+        - generic [ref=e64]: Idle
+        - generic [ref=e66]:
+          - generic [ref=e67]:
+            - heading "Microtask Queue" [level=4] [ref=e68]
+            - generic [ref=e69]: Empty
+          - generic [ref=e70]:
+            - heading "Macrotask Queue" [level=4] [ref=e71]
+            - generic [ref=e72]: Empty
+      - generic [ref=e73]:
+        - heading "Console" [level=3] [ref=e74]
+        - generic [ref=e75]: No output

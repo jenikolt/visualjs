@@ -1,0 +1,121 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "VisualJS" [level=1] [ref=e5]
+    - generic [ref=e6]: JavaScript Runtime Visualizer
+  - generic [ref=e7]:
+    - combobox [ref=e8] [cursor=pointer]:
+      - option "Examples..." [disabled] [selected]
+      - option "Counter Closure"
+      - option "Loop Closure Trap"
+      - option "Classic Event Loop"
+      - option "Promise Chain"
+      - option "Microtask vs Macrotask"
+      - option "Method vs Function this"
+      - option "call / apply / bind"
+      - option "new Operator"
+      - option "Arrow vs Regular this"
+      - option "Try / Catch / Finally"
+      - option "Basic Async/Await"
+      - option "Sequential Awaits"
+      - option "Async + Event Loop"
+      - option "Fibonacci"
+      - option "Factorial"
+    - button "Load" [ref=e10]
+    - button "Step" [ref=e11]
+    - button "Back" [ref=e12]
+    - button "Play" [ref=e13]
+    - button "Reset" [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]: "Speed:"
+      - slider [ref=e17]: "500"
+      - generic [ref=e18]: 500ms
+    - generic [ref=e19]:
+      - generic [ref=e20]: "Step: 22"
+      - button "Copied!" [active] [ref=e202]
+      - button "Dark" [ref=e23]
+  - generic [ref=e24]:
+    - generic [ref=e28]:
+      - generic [ref=e31]:
+        - generic [ref=e32]: "1"
+        - generic [ref=e33]: "2"
+        - generic [ref=e34]: "3"
+        - generic [ref=e35]: "4"
+        - generic [ref=e36]: "5"
+        - generic [ref=e37]: "6"
+        - generic [ref=e38]: "7"
+        - generic [ref=e39]: "8"
+        - generic [ref=e40]: "9"
+        - generic [ref=e41]: "10"
+        - generic [ref=e42]: "11"
+      - textbox [ref=e43]:
+        - generic [ref=e44]: "async function process() {"
+        - generic [ref=e76]: var a = await Promise.resolve("A");
+        - generic [ref=e77]: console.log(a);
+        - generic [ref=e78]: var b = await Promise.resolve("B");
+        - generic [ref=e79]: console.log(b);
+        - generic [ref=e80]: console.log("Done:", a + b);
+        - generic [ref=e81]: "}"
+        - generic [ref=e83]: process();
+        - generic [ref=e84]: console.log("After call");
+        - generic [ref=e85]: "// After call → A → B → Done: AB"
+    - generic [ref=e58]:
+      - generic [ref=e59]:
+        - heading "Call Stack" [level=3] [ref=e60]
+        - generic [ref=e61]:
+          - generic [ref=e86]:
+            - generic [ref=e88]: global()
+            - generic [ref=e90]:
+              - generic [ref=e91]:
+                - generic [ref=e92]: this
+                - generic [ref=e93]: ":"
+                - generic [ref=e94]: undefined
+              - generic [ref=e95]:
+                - generic [ref=e96]: Scope Chain
+                - generic [ref=e97]:
+                  - generic [ref=e98]: Global
+                  - generic [ref=e104]: "process: f process()"
+                - generic [ref=e100]:
+                  - generic [ref=e101]: Global
+                  - generic [ref=e102]: empty
+          - generic [ref=e175]:
+            - generic [ref=e176]:
+              - generic [ref=e177]: process()
+              - generic [ref=e178]: running
+            - generic [ref=e179]:
+              - generic [ref=e180]:
+                - generic [ref=e181]: this
+                - generic [ref=e182]: ":"
+                - generic [ref=e183]: undefined
+              - generic [ref=e184]:
+                - generic [ref=e185]: Scope Chain
+                - generic [ref=e186]:
+                  - generic [ref=e187]: Block
+                  - generic [ref=e188]:
+                    - generic [ref=e189]: "a: \"A\""
+                    - generic [ref=e190]: "b: \"B\""
+                - generic [ref=e191]:
+                  - generic [ref=e192]: async process()
+                  - generic [ref=e193]: empty
+                - generic [ref=e194]:
+                  - generic [ref=e195]: Global
+                  - generic [ref=e197]: "process: f process()"
+                - generic [ref=e198]:
+                  - generic [ref=e199]: Global
+                  - generic [ref=e200]: empty
+      - generic [ref=e130]:
+        - heading "Event Loop" [level=3] [ref=e131]
+        - generic [ref=e132]: Draining microtasks
+        - generic [ref=e134]:
+          - generic [ref=e135]:
+            - heading "Microtask Queue" [level=4] [ref=e136]
+            - generic [ref=e137]: Empty
+          - generic [ref=e140]:
+            - heading "Macrotask Queue" [level=4] [ref=e141]
+            - generic [ref=e142]: Empty
+      - generic [ref=e73]:
+        - heading "Console" [level=3] [ref=e74]
+        - generic [ref=e75]:
+          - generic [ref=e143]: ">After call"
+          - generic [ref=e170]: ">A"
+          - generic [ref=e173]: ">B"
+      - generic [ref=e201]: Executing line 6

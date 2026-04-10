@@ -1,0 +1,76 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "VisualJS" [level=1] [ref=e5]
+    - generic [ref=e6]: JavaScript Runtime Visualizer
+  - generic [ref=e7]:
+    - combobox [ref=e8] [cursor=pointer]:
+      - option "Examples…" [disabled] [selected]
+      - option "Counter Closure"
+      - option "Loop Closure Trap"
+      - option "Classic Event Loop"
+      - option "Promise Chain"
+      - option "Microtask vs Macrotask"
+      - option "Method vs Function this"
+      - option "call / apply / bind"
+      - option "new Operator"
+      - option "Arrow vs Regular this"
+      - option "Try / Catch / Finally"
+      - option "Fibonacci"
+      - option "Factorial"
+    - button "Load" [ref=e10]
+    - button "Step" [ref=e11]
+    - button "Play" [ref=e12]
+    - button "Reset" [ref=e13]
+    - generic [ref=e14]:
+      - generic [ref=e15]: "Speed:"
+      - slider [ref=e16]: "500"
+      - generic [ref=e17]: 500ms
+    - generic [ref=e19]: "Step: 0"
+  - generic [ref=e20]:
+    - generic [ref=e24]:
+      - generic [ref=e26]:
+        - generic [ref=e27]: "1"
+        - generic [ref=e28]: "2"
+        - generic [ref=e29]: "3"
+        - generic [ref=e30]: "4"
+        - generic [ref=e31]: "5"
+        - generic [ref=e32]: "6"
+        - generic [ref=e33]: "7"
+        - generic [ref=e34]: "8"
+        - generic [ref=e35]: "9"
+        - generic [ref=e36]: "10"
+        - generic [ref=e37]: "11"
+        - generic [ref=e71]: "12"
+      - textbox [ref=e38]:
+        - generic [ref=e39]: "function greet(greeting) {"
+        - generic [ref=e72]: console.log(greeting + ", " + this.name);
+        - generic [ref=e73]: "}"
+        - generic [ref=e75]: "var alice = { name: \"Alice\" };"
+        - generic [ref=e76]: "var bob = { name: \"Bob\" };"
+        - generic [ref=e78]: greet.call(alice, "Hello"); // "Hello, Alice"
+        - generic [ref=e79]: greet.apply(bob, ["Hi"]); // "Hi, Bob"
+        - generic [ref=e81]: var greetAlice = greet.bind(alice);
+        - generic [ref=e82]: greetAlice("Hey"); // "Hey, Alice"
+    - generic [ref=e53]:
+      - generic [ref=e54]:
+        - heading "Call Stack" [level=3] [ref=e55]
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - generic [ref=e85]: global()
+            - generic [ref=e86]: running
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - generic [ref=e89]: this
+              - generic [ref=e90]: ":"
+              - generic [ref=e91]: undefined
+            - generic [ref=e92]:
+              - generic [ref=e93]: Scope Chain
+              - generic [ref=e94]:
+                - generic [ref=e95]: Global
+                - generic [ref=e96]: empty
+              - generic [ref=e97]:
+                - generic [ref=e98]: Global
+                - generic [ref=e99]: empty
+      - generic [ref=e68]:
+        - heading "Console" [level=3] [ref=e69]
+        - generic [ref=e70]: No output
